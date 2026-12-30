@@ -4,7 +4,7 @@
 
 <p align="center"><strong>I turn the things I keep telling AI into open-source skills.</strong></p>
 
-## [cagy](https://github.com/hao405/agy-codex-loop) · Antigravity × Codex
+### [`cagy`](https://github.com/hao405/agy-codex-loop) · `Antigravity × Codex`
 
 > “Stick to the files we agreed on. Run the tests. Get a fresh pair of eyes on the diff.”
 

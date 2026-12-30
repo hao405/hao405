@@ -4,7 +4,7 @@
 
 <p align="center"><strong>我喜欢把反复叮嘱 AI 的那几句话，写成开源的 Agent Skills。</strong></p>
 
-## [cagy](https://github.com/hao405/agy-codex-loop) · Antigravity × Codex
+### [`cagy`](https://github.com/hao405/agy-codex-loop) · `Antigravity × Codex`
 
 > “只改说好的文件。改完跑测试，再找个没参与写代码的 Agent 看一遍。”
 
